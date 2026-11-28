@@ -1,5 +1,19 @@
 ---
-title: "<b>15\\.</b> Retez, G.<sup><a title='Corresponding author'>✉</a></sup>, <u>Rizzuto, M.</u><sup><a title='Corresponding author'>✉</a></sup>, Kuemmerle, T., Schmitz, O. J. **Exploring and mapping the potential effects of European bison rewilding on carbon dynamics in a mosaic landscape.** Ecological Monographs. <i>In press</i>."
+title: "<b>15\\.</b> Retez, G.<sup><a title='Corresponding author'>✉</a></sup>, <u>Rizzuto, M.</u><sup><a title='Corresponding author'>✉</a></sup>, Kuemmerle, T., Schmitz, O. J. **Exploring and mapping the potential effects of European bison rewilding on carbon dynamics in a mosaic landscape.** Ecological Monographs, 96(4): e70096. "
 collection: publications
 permalink: /publications/15_ACC_Bison_Romania
+excerpt: '[<span class="underline-on-hover" style="color:#FF6F6F">Abstract</span>](../publications/15_ACC_Bison_Romania)
+\| [<span class="underline-on-hover" style="color:#FF6F6F">Full text</span>](https://doi.org/10.1002/ecm.70096)
+\| [<span class="underline-on-hover" style="color:#FF6F66">Code and data</span>](https://doi.org/10.6084/m9.figshare.28839863)
+\| [<span class="underline-on-hover" style="color:#FF6F6F"><img src="../images/bibtex.svg">citation</span>](../bibtex/15_ACC_Bison_Romania.bib)'
 ---
+
+## Abstract
+
+<p style='text-align: justify;'>
+Abstract Many large mammals once roamed freely across landscapes, potentially impacting spatial biogeochemical cycling through their foraging and release of body wastes. Trophic rewilding aims to restore these movements and functional roles, but studies exploring how population restoration could impact biogeochemical cycling at broad scales are missing. We estimated the potential spatiotemporal effects of reintroduced European bison on carbon cycling across a mosaic landscape of grassland and forest gap ecosystems in the Romanian Carpathians by combining modeling of their impacts on carbon cycling with geospatial analyses of their landscape-scale movement. Our model accounted for carbon and nutrient fluxes and storage in soil, plants, and bison. We modeled European bison controls over biogeochemical cycling via recycling driven by nitrogen and carbon assimilation during foraging and its redistribution to soils and plants in the ecosystems through deposition of body wastes and carcasses. Our model was parameterized using published data from the study system, whenever available, or from comparable systems otherwise. We solved the model for steady-state conditions (i.e., a balanced carbon budget) on a per unit area basis for grassland and forest gap ecosystems predominantly used by European bison. Carbon dynamics were analyzed for two scenarios (1) a baseline (control) scenario, without European bison; and (2) a rewilding scenario, with European bison. Carbon model estimates were scaled to the landscape based on European bison's seasonal use of ecosystem types, as determined by movement and behavioral analyses. Within their current domain of impact within a 172 km<sup>2</sup> area, European bison are estimated to be contributing to the capture of 3091 (2720–3462) tons of carbon (tC) annually, representing an increase in uptake by 18%. Our model thus provides a framework and tool to predict and map the enhanced carbon capture due to the restoration of large herbivores across wide landscapes, but quantifying their realized impact will require further empirical parameterization from direct field studies. Although the resulting climate benefits are modest relative to those achievable through reductions in greenhouse gas emissions or afforestation, our findings indicate that trophic rewilding can combine species restoration with climate change mitigation.
+</p>
+
+[<span class="underline-on-hover" style="color:#FF6F6F">Full text</span>](https://doi.org/10.1002/ecm.70096)
+\| [<span class="underline-on-hover" style="color:#FF6F66">Code and data</span>](https://doi.org/10.6084/m9.figshare.28839863)
+\| [<span class="underline-on-hover" style="color:#FF6F6F"><img src="../images/bibtex.svg">citation</span>](../bibtex/15_ACC_Bison_Romania.bib)
