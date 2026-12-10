@@ -1,5 +1,5 @@
 ---
-title: "<b>15\\.</b> Retez, G.<sup><a title='Corresponding author'>✉</a>,&dagger;</sup>, <u>Rizzuto, M.</u><sup><a title='Corresponding author'>✉</a>,&dagger;</sup>, Kuemmerle, T., Schmitz, O. J. **Exploring and mapping the potential effects of European bison rewilding on carbon dynamics in a mosaic landscape.** Ecological Monographs, 96(4): e70096. <img src='../images/open_access.png'> <sup>,&dagger</sup><i>Equal contribution</i>"
+title: "<b>15\\.</b> Retez, G.<sup><a title='Corresponding author'>✉</a>,&dagger;</sup>, <u>Rizzuto, M.</u><sup><a title='Corresponding author'>✉</a>,&dagger;</sup>, Kuemmerle, T., Schmitz, O. J. **Exploring and mapping the potential effects of European bison rewilding on carbon dynamics in a mosaic landscape.** Ecological Monographs, 96(4): e70096. <img src='../images/open_access.png'><br><sup>&dagger</sup><i>Equal contribution</i>"
 collection: publications
 permalink: /publications/15_ACC_Bison_Romania
 excerpt: '[<span class="underline-on-hover" style="color:#FF6F6F">Abstract</span>](../publications/15_ACC_Bison_Romania)
