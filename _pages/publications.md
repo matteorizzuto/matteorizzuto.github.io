@@ -9,13 +9,13 @@ author_profile: true
 
 {% include base_path %}
 
-<h2><i>In progress</i></h2>
+<!-- <h2><i>In progress</i></h2>
 
   {% for post in site.inprogress reversed%}
     {% include archive-single-pub.html %}
   {% endfor %}
 
-<br>
+<br> -->
 
 {% include base_path %}
 
