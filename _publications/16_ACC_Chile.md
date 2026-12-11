@@ -2,7 +2,8 @@
 title: "<b>16\\.</b> <u>Rizzuto, M.</u><sup><a title='Corresponding author'>✉</a></sup>, Espinoza, I., Saucedo, C., Schmitz, O. J.  **Trophic rewilding pumas and guanacos: estimating the potential to enhance carbon sequestration in a Patagonian grassland ecosystem.** Ecological Solutions and Evidence, 7, e70352. <img src='../images/open_access.png'>"
 collection: publications
 permalink: /publications/16_ACC_Chile
-excerpt: '[<span class="underline-on-hover" style="color:#FF6F6F">Full text</span>](https://doi.org/10.1002/2688-8319.70352)
+excerpt: '[<span class="underline-on-hover" style="color:#FF6F6F">Abstract</span>](../publications/16_ACC_Chile)
+\| [<span class="underline-on-hover" style="color:#FF6F6F">Full text</span>](https://doi.org/10.1002/2688-8319.70352)
 \| [<span class="underline-on-hover" style="color:#FF6F66">Code and data</span>](https://doi.org/10.6084/m9.figshare.30086356)
 \| [<span class="underline-on-hover" style="color:#FF6F6F"><img src="../images/bibtex.svg">citation</span>](../bibtex/16_ACC_Chile.bib)'
 ---
