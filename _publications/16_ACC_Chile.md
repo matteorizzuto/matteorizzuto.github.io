@@ -21,6 +21,8 @@ Spanish abstract follows the English version.
 <li><i>Practical implications</i>. We illustrate how to develop first approximation estimates of carbon capture and storage to help assess the feasibility of trophic rewilding as a NbCS. Our modelling revealed that restoring a puma-guanaco trophic cascade could be a feasible NbCS, and identified looming uncertainties about the fate of carbon that need further empirical exploration. More generally, the modelling identifies key measurements that can inform whether restoring trophic cascades can contribute to NbCS.<li>
 </ol>
 
+<!-- -->
+
 #### Español
 
 <ol>
